@@ -1,0 +1,9 @@
+
+---
+
+```txt
+numpy
+PyQt5
+pyqtgraph
+scipy
+pandas
